@@ -18,4 +18,5 @@
 #--platform=linux/amd64 redis:8.8.3-alpine3.23
 #--platform=linux/amd64 livekit/livekit-server:v1.13.10
 #--platform=linux/arm64 livekit/livekit-server:v1.13.10
---platform=linux/arm64 sonarqube:community
+#--platform=linux/arm64 sonarqube:community
+ghcr.io/wh1isper/mcp-email-server:1.6.2
