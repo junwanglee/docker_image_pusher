@@ -19,4 +19,4 @@
 #--platform=linux/amd64 livekit/livekit-server:v1.13.10
 #--platform=linux/arm64 livekit/livekit-server:v1.13.10
 #--platform=linux/arm64 sonarqube:community
-ghcr.io/wh1isper/mcp-email-server:1.6.2
+ghcr.io/wh1isper/mcp-email-server:1.21.0
